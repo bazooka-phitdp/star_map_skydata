@@ -3,7 +3,7 @@
   "cultures": [
     {
       "id": "western_rey",
-      "enabled": true,
+      "enabled": false,
       "name": "Western (H.A. Rey)",
       "region": "Europe",
       "file": "cultures/western_rey.zip",
@@ -13,7 +13,7 @@
     },
     {
       "id": "western_SnT",
-      "enabled": true,
+      "enabled": false,
       "name": "Western (Sky & Telescope)",
       "region": "Europe",
       "file": "cultures/western_SnT.zip",
@@ -23,7 +23,7 @@
     },
     {
       "id": "western_hlad",
-      "enabled": true,
+      "enabled": false,
       "name": "Western (O. Hlad)",
       "region": "Europe",
       "file": "cultures/western_hlad.zip",
@@ -33,7 +33,7 @@
     },
     {
       "id": "modern_iau",
-      "enabled": true,
+      "enabled": false,
       "name": "Modern (IAU)",
       "region": "Europe",
       "file": "cultures/modern_iau.zip",
@@ -43,7 +43,7 @@
     },
     {
       "id": "modern_sternenkarten",
-      "enabled": true,
+      "enabled": false,
       "name": "Modern (Sternenkarten)",
       "region": "Europe",
       "file": "cultures/modern_sternenkarten.zip",
@@ -53,7 +53,7 @@
     },
     {
       "id": "ruelle",
-      "enabled": true,
+      "enabled": false,
       "name": "Ruelle",
       "region": "Europe",
       "file": "cultures/ruelle.zip",
@@ -123,7 +123,7 @@
     },
     {
       "id": "sami",
-      "enabled": true,
+      "enabled": false,
       "name": "Sámi",
       "region": "Europe",
       "file": "cultures/sami.zip",
@@ -163,7 +163,7 @@
     },
     {
       "id": "sardinian",
-      "enabled": true,
+      "enabled": false,
       "name": "Sardinian",
       "region": "Europe",
       "file": "cultures/sardinian.zip",
@@ -173,7 +173,7 @@
     },
     {
       "id": "chinese",
-      "enabled": true,
+      "enabled": false,
       "name": "Chinese",
       "region": "Asia",
       "file": "cultures/chinese.zip",
@@ -193,7 +193,7 @@
     },
     {
       "id": "chinese_chenzhuo",
-      "enabled": true,
+      "enabled": false,
       "name": "Chinese (Chenzhuo)",
       "region": "Asia",
       "file": "cultures/chinese_chenzhuo.zip",
@@ -203,7 +203,7 @@
     },
     {
       "id": "chinese_manchu",
-      "enabled": true,
+      "enabled": false,
       "name": "Chinese (Manchu)",
       "region": "Asia",
       "file": "cultures/chinese_manchu.zip",
@@ -213,7 +213,7 @@
     },
     {
       "id": "chinese_song_dynasty",
-      "enabled": true,
+      "enabled": false,
       "name": "Chinese (Song Dynasty)",
       "region": "Asia",
       "file": "cultures/chinese_song_dynasty.zip",
@@ -223,7 +223,7 @@
     },
     {
       "id": "chinese_xianglin",
-      "enabled": true,
+      "enabled": false,
       "name": "Chinese (Xianglin)",
       "region": "Asia",
       "file": "cultures/chinese_xianglin.zip",
@@ -233,7 +233,7 @@
     },
     {
       "id": "chinese_yuan_dynasty",
-      "enabled": true,
+      "enabled": false,
       "name": "Chinese (Yuan Dynasty)",
       "region": "Asia",
       "file": "cultures/chinese_yuan_dynasty.zip",
@@ -243,7 +243,7 @@
     },
     {
       "id": "korean",
-      "enabled": true,
+      "enabled": false,
       "name": "Korean",
       "region": "Asia",
       "file": "cultures/korean.zip",
@@ -253,7 +253,7 @@
     },
     {
       "id": "japanese",
-      "enabled": true,
+      "enabled": false,
       "name": "Japanese (Yasui Map)",
       "region": "Asia",
       "file": "cultures/japanese.zip",
@@ -263,7 +263,7 @@
     },
     {
       "id": "japanese_moon_stations",
-      "enabled": true,
+      "enabled": false,
       "name": "Japanese moon stations",
       "region": "Asia",
       "file": "cultures/japanese_moon_stations.zip",
@@ -273,7 +273,7 @@
     },
     {
       "id": "indian",
-      "enabled": true,
+      "enabled": false,
       "name": "Indian (Vedic)",
       "region": "Asia",
       "file": "cultures/indian.zip",
@@ -323,7 +323,7 @@
     },
     {
       "id": "bugis",
-      "enabled": true,
+      "enabled": false,
       "name": "Bugis",
       "region": "Asia",
       "file": "cultures/bugis.zip",
@@ -333,7 +333,7 @@
     },
     {
       "id": "mandar",
-      "enabled": true,
+      "enabled": false,
       "name": "Mandar",
       "region": "Asia",
       "file": "cultures/mandar.zip",
@@ -343,7 +343,7 @@
     },
     {
       "id": "siberian",
-      "enabled": true,
+      "enabled": false,
       "name": "Siberian",
       "region": "Asia",
       "file": "cultures/siberian.zip",
@@ -363,7 +363,7 @@
     },
     {
       "id": "arabic_ancient",
-      "enabled": true,
+      "enabled": false,
       "name": "Arabic (Ancient)",
       "region": "Middle East",
       "file": "cultures/arabic_ancient.zip",
@@ -373,7 +373,7 @@
     },
     {
       "id": "arabic_arabian_peninsula",
-      "enabled": true,
+      "enabled": false,
       "name": "Arabic (Arabian Peninsula)",
       "region": "Middle East",
       "file": "cultures/arabic_arabian_peninsula.zip",
@@ -383,7 +383,7 @@
     },
     {
       "id": "arabic_lunar_stations",
-      "enabled": true,
+      "enabled": false,
       "name": "Arabic lunar stations",
       "region": "Middle East",
       "file": "cultures/arabic_lunar_stations.zip",
@@ -413,7 +413,7 @@
     },
     {
       "id": "egyptian",
-      "enabled": true,
+      "enabled": false,
       "name": "Egyptian",
       "region": "Africa",
       "file": "cultures/egyptian.zip",
@@ -483,7 +483,7 @@
     },
     {
       "id": "tongan",
-      "enabled": true,
+      "enabled": false,
       "name": "Tongan",
       "region": "Oceania",
       "file": "cultures/tongan.zip",
@@ -493,7 +493,7 @@
     },
     {
       "id": "samoan",
-      "enabled": true,
+      "enabled": false,
       "name": "Samoan",
       "region": "Oceania",
       "file": "cultures/samoan.zip",
@@ -503,7 +503,7 @@
     },
     {
       "id": "anutan",
-      "enabled": true,
+      "enabled": false,
       "name": "Anutan",
       "region": "Oceania",
       "file": "cultures/anutan.zip",
@@ -553,7 +553,7 @@
     },
     {
       "id": "navajo",
-      "enabled": true,
+      "enabled": false,
       "name": "Navajo",
       "region": "Americas",
       "file": "cultures/navajo.zip",
@@ -593,7 +593,7 @@
     },
     {
       "id": "tupi",
-      "enabled": true,
+      "enabled": false,
       "name": "Tupi",
       "region": "Americas",
       "file": "cultures/tupi.zip",
@@ -603,7 +603,7 @@
     },
     {
       "id": "tukano",
-      "enabled": true,
+      "enabled": false,
       "name": "Tukano",
       "region": "Americas",
       "file": "cultures/tukano.zip",
