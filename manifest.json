@@ -287,9 +287,9 @@
       "name": "Indian (Nakshatras)",
       "region": "Asia",
       "file": "cultures/indian_nakshatras.zip",
-      "size": 1411627,
-      "sha1": "c2d5096309cd30925ebca0eb72ee7bb4e0e0546c",
-      "version": 2
+      "size": 360974,
+      "sha1": "0a1e698bfe630047e3397815f120dcfb9fc03481",
+      "version": 3
     },
     {
       "id": "mongolian",
